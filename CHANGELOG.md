@@ -6,6 +6,13 @@ Future CHANGELOG notes will be in GitHub release notes
 
 * Docs: document the last four options and split contributor docs ([#463](https://github.com/test-kitchen/kitchen-docker/pull/463)) ([4818bce](https://github.com/test-kitchen/kitchen-docker/commit/4818bce))
 
+## [3.4.2](https://github.com/test-kitchen/kitchen-docker/compare/v3.4.1...v3.4.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* allow Test Kitchen 5 ([5580f07](https://github.com/test-kitchen/kitchen-docker/commit/5580f0727f37192f6e968623d4baadb44fef0b67))
+
 ## [3.4.1](https://github.com/test-kitchen/kitchen-docker/compare/v3.4.0...v3.4.1) (2026-08-30)
 
 
